@@ -1,0 +1,6 @@
+/data
+/build
+/bandogram/static
+node_modules
+__pycache__
+.ruff_cache

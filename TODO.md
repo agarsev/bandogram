@@ -1,0 +1,3 @@
+- example: add a video example and a bandogram image, etc
+- notebook: create an example notebook for people to try, add colab link
+- release: github release with built wheel

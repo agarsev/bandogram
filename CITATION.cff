@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: Please cite the following work when using this software.
+type: software
+abstract: >-
+  Understanding the structure of sign language movements requires methods that
+  can isolate and analyze the hierarchical and simultaneous nature of sign
+  articulation. We present a method for tracking and visualizing sign language
+  movements that progressively isolates dependent movements within the
+  articulatory chain: hand rotation from arm displacement and finger movement
+  from hand movement. Using MediaPipe hand tracking on ordinary 2D video, we
+  decompose motion into separate gestural components and compute velocity and
+  direction for each articulator. We present these movement channels in a
+  time-aligned multi-band visualization that reveals temporal structure,
+  bimanual synchronization patterns, and the coordination of different
+  articulatory components. An interactive web-based viewer synchronizes the
+  visualization with video, enabling researchers to efficiently explore movement
+  patterns and their relationship to signing. We demonstrate the method with
+  examples from isolated signs and continuous signing, showing how it reveals
+  patterns that are difficult to observe in raw video, including bimanual
+  coordination, internal movements, and the distinction between linguistic and
+  non-linguistic segments. This approach provides accessible tools for empirical
+  investigation of rhythmic and prosodic patterns in sign languages.
+authors:
+  - family-names: Sevilla
+    given-names: Antonio F. G.
+    orcid: https://orcid.org/0000-0001-9025-1724
+  - family-names: Lahoz-Bengoechea
+    given-names: José María
+    orcid: https://orcid.org/0000-0002-4654-6776
+doi: 10.63317/32sdurbs4fio
+identifiers:
+  - type: doi
+    value: 10.63317/32sdurbs4fio
+title: >-
+  Decomposing Sign Language Movements: A Multi-Band Visualization Method for
+  Articulatory Analysis

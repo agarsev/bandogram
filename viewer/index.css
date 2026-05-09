@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+/* ── Themes ──────────────────────────────────────────────────────────────
+ * Active theme is set via `document.documentElement.dataset.theme`.
+ * Dark theme (default) uses Tailwind's built-in values.
+ * ──────────────────────────────────────────────────────────────────────── */
+
+/* Pastel: warm cream/linen, muted sage & dusty-blue accents */
+[data-theme="pastel"] {
+  /* ── Backgrounds ── */
+  --color-gray-900: #f3f0ea;   /* main bg, plot area  */
+  --color-gray-800: #e9e5dd;   /* sidebar, strips     */
+  --color-gray-700: #cdc8be;   /* borders, drag handle */
+
+  /* ── Text ── */
+  --color-gray-600: #a09890;   /* placeholder, dim    */
+  --color-gray-500: #7e7a70;   /* section labels      */
+  --color-gray-400: #5e5a52;   /* list items          */
+  --color-gray-300: #3c3830;   /* corpus text         */
+  --color-gray-200: #2a2420;   /* primary text        */
+
+  /* ── Accent — sage green, more saturated ── */
+  --color-teal-500: #58aa8a;
+  --color-teal-600: #489878;
+  --color-teal-700: #c88c2c;   /* note block fill — amber  */
+  --color-teal-400: #b07820;   /* note block border — amber */
+
+  /* ── Action buttons — burnt orange (track + save-note) ── */
+  --color-blue-900: #d06820;   /* track button bg     */
+  --color-blue-800: #b85810;   /* track button hover  */
+  --color-blue-700: #a04c08;   /* track button border */
+  --color-blue-300: #3c1400;   /* track button text   */
+
+  /* ── Loop markers — Tailwind defaults (same as dark mode) ── */
+  /* red-500, red-400, blue-500, blue-400: no override */
+
+  /* ── Status ── */
+  --color-purple-900: #e4ddf0; /* loop region tint    */
+  --color-green-800: #d06820;  /* save note bg (matches track button) */
+  --color-green-700: #b85810;  /* save note hover     */
+  --color-green-300: #3c1400;  /* save note text      */
+  --color-amber-400: #c49456;  /* processing pulse    */
+}
+
+/* ── Scrollbar ── */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-gray-700, #374151) transparent;
+}
+*::-webkit-scrollbar { width: 4px; height: 4px; }
+*::-webkit-scrollbar-track { background: transparent; }
+*::-webkit-scrollbar-thumb { background-color: var(--color-gray-700, #374151); border-radius: 2px; }
+*::-webkit-scrollbar-thumb:hover { background-color: var(--color-gray-600, #4b5563); }
